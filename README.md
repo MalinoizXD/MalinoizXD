@@ -56,8 +56,8 @@
 ## <picture><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="25"/></picture> GitHub Stats
 
 <div align="center">
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=MalinoizXD&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=6AD3F7&text_color=FFFFFF&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MalinoizXD&layout=compact&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=FFFFFF&langs_count=8" alt="Top Languages"/>
+<img height="160" src="https://github-readme-stats-sigma-five.vercel.app/api?username=MalinoizXD&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=6AD3F7&text_color=FFFFFF&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
+<img height="160" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=MalinoizXD&layout=compact&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=FFFFFF&langs_count=8" alt="Top Languages"/>
 </div>
 
 <div align="center">
@@ -69,7 +69,6 @@
 ## <picture><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Trophy.png" width="25"/></picture> Trophies
 
 <div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=MalinoizXD&theme=radical&no-frame=true&row=1&column=6&margin-w=8" alt="Trophies"/>
 </div>
 
 <br/>
@@ -91,7 +90,7 @@
 ## <picture><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="25"/></picture> Activity
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MalinoizXD&bg_color=0D1117&color=FFFFFF&line=8B5CF6&point=6AD3F7&area=true&area_color=8B5CF6&hide_border=true" alt="Activity Graph"/>
+<img src="https://github-readme-activity-graph-sigma-five.vercel.app/graph?username=MalinoizXD&bg_color=0D1117&color=FFFFFF&line=8B5CF6&point=6AD3F7&hide_border=true" alt="Activity Graph"/>
 </div>
 
 <br/>
