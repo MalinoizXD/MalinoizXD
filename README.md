@@ -56,8 +56,8 @@
 ## <picture><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="25"/></picture> GitHub Stats
 
 <div align="center">
-<img height="160" src="https://github-readme-stats-sigma-five.vercel.app/api?username=MalinoizXD&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=6AD3F7&text_color=FFFFFF&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
-<img height="160" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=MalinoizXD&layout=compact&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=FFFFFF&langs_count=8" alt="Top Languages"/>
+<img height="160" src="https://github-readme-stats-one-bice.vercel.app/api?username=MalinoizXD&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=6AD3F7&text_color=FFFFFF&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
+<img height="160" src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=MalinoizXD&layout=compact&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=FFFFFF&langs_count=8" alt="Top Languages"/>
 </div>
 
 <div align="center">
@@ -69,6 +69,9 @@
 ## <picture><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Trophy.png" width="25"/></picture> Trophies
 
 <div align="center">
+<img src="https://img.shields.io/badge/Total%20Contributions-4%2C795-8B5CF6?style=for-the-badge&labelColor=0D1117" alt="Total Contributions 4,795"/>
+<img src="https://img.shields.io/badge/Longest%20Streak-44%20days-6AD3F7?style=for-the-badge&labelColor=0D1117" alt="Longest Streak 44 days"/>
+<img src="https://img.shields.io/badge/Coding%20Since-2020-0EA5E9?style=for-the-badge&labelColor=0D1117" alt="Coding since 2020"/>
 </div>
 
 <br/>
